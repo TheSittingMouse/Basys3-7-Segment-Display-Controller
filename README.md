@@ -98,4 +98,3 @@ currently, the repository does not include testbench sources. They are on the wa
 - `o_seg`, `o_dp`, and `o_an` are active-low outputs.
 - The decimal point is limited to a single digit at a time through `i_dp_idx`; there is no support for multiple decimal points.
 - There is no ready/valid handshake, buffering, or write-acceptance logic. The display shows whatever values are present on the inputs as the scan cycles through the digits.
-- The repository currently does not include constraint files, scripts, simulation sources, measured implementation reports, or waveform artifacts.
