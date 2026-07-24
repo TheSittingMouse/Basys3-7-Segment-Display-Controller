@@ -21,16 +21,16 @@ begin
     p_VAL_DISP_SELECT : process (i_number) is
     begin
         case i_number is
-            when 0  => o_val_disp <= "1000000";
-            when 1  => o_val_disp <= "1111001";
-            when 2  => o_val_disp <= "0100100";
-            when 3  => o_val_disp <= "0110000";
-            when 4  => o_val_disp <= "0011001";
-            when 5  => o_val_disp <= "0010010";
-            when 6  => o_val_disp <= "0000010";
-            when 7  => o_val_disp <= "1111000";
-            when 8  => o_val_disp <= "0000000";
-            when 9  => o_val_disp <= "0010000";
+            when 0 => o_val_disp <= "1000000";
+            when 1 => o_val_disp <= "1111001";
+            when 2 => o_val_disp <= "0100100";
+            when 3 => o_val_disp <= "0110000";
+            when 4 => o_val_disp <= "0011001";
+            when 5 => o_val_disp <= "0010010";
+            when 6 => o_val_disp <= "0000010";
+            when 7 => o_val_disp <= "1111000";
+            when 8 => o_val_disp <= "0000000";
+            when 9 => o_val_disp <= "0010000";
             when 10 => o_val_disp <= "0001000";
             when 11 => o_val_disp <= "0000011";
             when 12 => o_val_disp <= "1000110";

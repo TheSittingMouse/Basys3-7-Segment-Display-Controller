@@ -3,9 +3,6 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 
 
---type t_disp is array (0 to 3) of natural range 0 to 15;
-
-
 entity four_val_mux is
     Port (
         i_clk : in std_logic;
