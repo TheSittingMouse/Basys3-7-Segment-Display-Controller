@@ -1,6 +1,6 @@
 # Basys3 Four-Digit Seven-Segment Controller
 
-This repository contains a small VHDL controller for driving a four-digit seven-segment display through multiplexed scanning. The design is split into three synthesizable entities: `four_digit_seven_seg_ctrl`, `four_val_mux`, and `disp_ctrl`.
+This repository contains a small VHDL controller for driving a four-digit seven-segment display through multiplexed scanning. The design is split into three synthesizable entities: `four_val_mux`, `disp_ctrl`, and `four_digit_seven_seg_ctrl` that combines the other two to allow for full control of the multiplexed seven-segment display.
 
 The repository is currently work-in-progress as I only used it for displaying some simple values on the 7-segment display. In future iterations, I plan on makig it much more robust and capable.
 
@@ -48,37 +48,34 @@ The design has no reset input. Its sequencing is therefore entirely clock-driven
 
 ## Implementation Results
 
-Measured results depend on the selected FPGA device, tool version, clock constraint, and scan timing constants. 
+Measured results depend on the selected FPGA device, tool version and clock constraint, and may differ if implemented on other conditions than here.
 
 ### Setup
 
 | Item | Value |
 | --- | --- |
-| FPGA Part | Not provided in the repository |
-| Tool Version | Not provided in the repository |
-| Clock Constraint | Not provided in the repository |
+| FPGA Part | `xc7a35tpcg236-1 (Basys3)` |
+| Tool Version | `Vivado v2025.2 (64-bit` |
+| Clock Constraint | `100MHz system clock` |
 | Important Configuration | `c_ON_CYCLES = 400000`, `c_OFF_CYCLES = 10` |
-| Report Type | No measured reports present |
+| Report Type | `Post-Implementation` |
 
 ### Timing
 
 | Metric | Value |
 | --- | --- |
-| Worst Negative Slack (WNS) | Not available |
-| Total Negative Slack (TNS) | Not available |
-| Worst Hold Slack (WHS) | Not available |
-| Total Hold Slack (THS) | Not available |
+| Worst Negative Slack (WNS) | `4.514 ns` |
+| Total Negative Slack (TNS) | `0.000 ns` |
+| Worst Hold Slack (WHS) | `0.250 ns` |
+| Total Hold Slack (THS) | `0.000 ns` |
 
 ### Utilization
 
 | Resource | Used |
 | --- | --- |
-| LUT | Not available |
-| LUTRAM | Not available |
-| FF | Not available |
-| BRAM | Not available |
-| DSP | Not available |
-| IO | Not available |
+| LUT | `23` |
+| FF | `27` |
+| IO | `35` |
 
 ## Verification
 
@@ -87,7 +84,7 @@ currently, the repository does not include testbench sources. They are on the wa
 
 ## Waveforms
 
-
+Basys3 implementation images and waveforms coming
 
 
 ## Notes / Limitations
